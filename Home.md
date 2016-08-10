@@ -1,6 +1,9 @@
 Welcome to the InformationExtraction wiki!
 
 ### Table of Contents
-- [Overview](https://github.com/intel-analytics/InformationExtraction/wiki/Overview)
+- Overview
  
 
+***
+### Overview
+Develop a reusable and scalable machine learning capability on entity relationship extraction. The entity extractor can integrate into the existing architecture platform. 
