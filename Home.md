@@ -15,10 +15,14 @@ Output: Structured data in data store and accessible via UI, e.g. (John Smith, C
 
 More specifically, it’s a Relation Extraction problem. (https://en.wikipedia.org/wiki/Relationship_extraction). We formulate the problem as a classification problem (in a discriminative framework).
 
-2.	Architecture 
+***
+
+### Architecture 
 
  
-3.	System and Process Flow:
+
+***
+### System and Process Flow:
 
  
 
@@ -34,7 +38,10 @@ Iterative tuning steps
 	Conduct training 
 	Merge the binary relationship into a 3-ary relation. (by graph techniques)
 	Evaluate the result against the test dataset.
-4.	Getting Started
+
+***
+
+### Getting Started
 	Required Env :
            * * * * * *  Scala 2.10.4 + Spark 1.6;
            * * * * * * Scala 2.11.8 + Spark 2.0
@@ -43,7 +50,10 @@ Iterative tuning steps
 	1)Download latest stanford coreNLP model from here.
 	2)Uncompress the downloaded jar file, and replace the edu folder in project ie.
 	3)Run SparkBatchTest, input data file paths or sentences to test.
-5.	More info
+
+***
+
+### More info
 Relation Extraction problems have been investigated for over 2 decades. Many available toolsets:
 * * * * * * 	Stanford Relation Extraction： http://nlp.stanford.edu/software/relationExtractor.html 
 * * * * * * 	mit-nlp/MITIE: https://github.com/mit-nlp/MITIE 
