@@ -59,7 +59,7 @@ Iterative tuning steps
 
 ### More info
 Relation Extraction problems have been investigated for over 2 decades. Many available toolsets:
-* Stanford Relation Extraction：http://nlp.stanford.edu/software/relationExtractor.html 
+* Stanford Relation Extraction：http://nlp.stanford.edu/software/relationExtractor.html 
 * 	mit-nlp/MITIE: https://github.com/mit-nlp/MITIE 
 *       Alchemyapi: http://www.alchemyapi.com/products/alchemylanguage/relation-extraction 
 *       GATE: https://gate.ac.uk/ie/
