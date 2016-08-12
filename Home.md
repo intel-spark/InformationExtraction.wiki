@@ -32,17 +32,7 @@ More specifically, it’s a Relation Extraction problem.(https://en.wikipedia.or
 
   
  
-Iterative tuning steps
-	
-* Do initial feature engineering (tokenization, lemma)
-* 	Use NER from Stanford to do the parsing and entity extraction. 
-* 	Co-reference resolution. Possible options are coreNLP and Relation extraction from Stanford.
-* 	Start relation extraction. We may need to perform 3 independent relation extraction. ([name, title], [name, organization], [title, organization])
-* 	Feature extraction and transform for relation extraction, as the relation extraction can be regarded as an classification problem. (whether there’s a relationship in the sentence)
-* 	We’ll need to generate the training dataset and validation dataset. (I’m not sure how yet, this is basically manual work…)
-* 	Conduct training 
-* 	Merge the binary relationship into a 3-ary relation. (by graph techniques)
-* 	Evaluate the result against the test dataset.
+
 
 ***
 
