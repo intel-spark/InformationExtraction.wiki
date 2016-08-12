@@ -2,16 +2,20 @@ Welcome to the InformationExtraction wiki!
 
 ### Table of Contents
 - Overview
+- Architecture
+- Process Flow
+- Getting Started
+- More Info
  
 
 ***
 ### Overview
 
-The project is to extract org hierarchy, names, titles, Business units from unstructured documents such as Web crawling with specific URLs,  and can be supported via Information Extraction techniques。 For example:
+The project is to extract org hierarchy, names, titles, Business units from unstructured documents such as Web crawling with specific URLs,  and can be supported via Information Extraction techniques. For example:
+_      Ternary relation: T= (people, job, company)  _
+      _Input: Web page saved in HDFS, e.g. John Smith is the CEO at Inc. Corp” _
+      _Output: Structured data in data store and accessible via UI, e.g. (John Smith, CEO, Inc. Corp)_
 
-Ternary relation: T= (people, job, company)  
-Input: Web page saved in HDFS, e.g. John Smith is the CEO at Inc. Corp” 
-Output: Structured data in data store and accessible via UI, e.g. (John Smith, CEO, Inc. Corp)
 
 More specifically, it’s a Relation Extraction problem. (https://en.wikipedia.org/wiki/Relationship_extraction). We formulate the problem as a classification problem (in a discriminative framework).
 
@@ -22,7 +26,7 @@ More specifically, it’s a Relation Extraction problem. (https://en.wikipedia.o
  
 
 ***
-### System and Process Flow:
+### System and Process Flow
 
  
 
@@ -55,7 +59,7 @@ Iterative tuning steps
 
 ### More info
 Relation Extraction problems have been investigated for over 2 decades. Many available toolsets:
-* * * * * * 	Stanford Relation Extraction： http://nlp.stanford.edu/software/relationExtractor.html 
-* * * * * * 	mit-nlp/MITIE: https://github.com/mit-nlp/MITIE 
-* * * * * * 	Alchemyapi: http://www.alchemyapi.com/products/alchemylanguage/relation-extraction 
-* * * * * * 	GATE: https://gate.ac.uk/ie/
+* 	Stanford Relation Extraction：http://nlp.stanford.edu/software/relationExtractor.html 
+* 	mit-nlp/MITIE: https://github.com/mit-nlp/MITIE 
+*       Alchemyapi: http://www.alchemyapi.com/products/alchemylanguage/relation-extraction 
+*       GATE: https://gate.ac.uk/ie/
