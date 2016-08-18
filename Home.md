@@ -88,7 +88,7 @@ Having labeled the data, [TabConverter.scala](../blob/master/ie/src/main/scala/c
 
 ## Train an NER classifier
 
-The training data is put in the folder [data/NERDepartment](../tree/master/ie/data/NERDepartment). It includes the data files, the meaning of the columns, and what features to generate via a properties file. The data files are in tab-separated columns, with minimally the word tokens in one column and the class labels in another column. [TrainModel.java] parses the files and creates a new classifier, and the new classifier is stored in [model](../tree/master/ie/model/) 
+The training data is put in the folder [data/NERDepartment](../tree/master/ie/data/NERDepartment). It includes the data files, the meaning of the columns, and what features to generate via a properties file. The data files are in tab-separated columns, with minimally the word tokens in one column and the class labels in another column. [TrainModel.java] (../blob/master/ie/src/main/java/com/intel/ie/TrainModel.java) parses the files and creates a new classifier. The process needs several minutes and the new classifier is stored in [model](../tree/master/ie/model/) 
 
 ***
 # Getting Started
