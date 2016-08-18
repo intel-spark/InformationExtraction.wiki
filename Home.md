@@ -86,6 +86,10 @@ Manual labeled pages are put in the folder [data/evaluation/maunal](../tree/mast
 
 Having labeled the data, [TabConverter.scala](../blob/master/ie/src/main/scala/com/intel/ie/evaluation/preparation/label/TabConverter.scala) parses the labeled files and extracts a list of relations for each page, and the results are stored in [data/evaluation/extraction](../tree/master/ie/data/evaluation/extraction) 
 
+## Train an NER classifier
+
+The training data is put in the folder [data/NERDepartment](../tree/master/ie/data/NERDepartment). It includes the data files, the meaning of the columns, and what features to generate via a properties file. The data files are in tab-separated columns, with minimally the word tokens in one column and the class labels in another column. [TrainModel.java] parses the files and creates a new classifier, and the new classifier is stored in [model](../tree/master/ie/model/) 
+
 ***
 # Getting Started
 Required Env :
