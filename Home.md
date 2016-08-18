@@ -28,11 +28,13 @@ More specifically, it’s a Relation Extraction problem.(https://en.wikipedia.or
 ***
 ### System and Process Flow
 
+System Flow: 
  
-
+![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/images/Systemflow.png)
   
- 
+Process Flow:
 
+![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/images/processflow.png)
 
 ***
 
