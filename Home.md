@@ -23,7 +23,7 @@ More specifically, it’s a Relation Extraction problem.(https://en.wikipedia.or
 
 ### Architecture 
 
- 
+ ![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/images/Architecture.png)
 
 ***
 ### System and Process Flow
