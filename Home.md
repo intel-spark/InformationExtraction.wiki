@@ -5,6 +5,7 @@ Welcome to the InformationExtraction wiki!
 - Architecture
 - System and Process Flow
 - DataSet
+- Evaluation
 - Getting Started
 - More Info
  
@@ -89,6 +90,16 @@ Having labeled the data, [TabConverter.scala](../blob/master/ie/src/main/scala/c
 ## Train an NER classifier
 
 The training data is put in the folder [data/NERDepartment](../tree/master/ie/data/NERDepartment). It includes the data files, the meaning of the columns, and what features to generate via a properties file. The data files are in tab-separated columns, with minimally the word tokens in one column and the class labels in another column. [TrainModel.java] (../blob/master/ie/src/main/java/com/intel/ie/TrainModel.java) parses the files and creates a new classifier. The process needs several minutes and the new classifier is stored in [model](../tree/master/ie/model/) 
+
+***
+# Evaluation
+The evaluation system consists of two parts: NER evaluation and relation extraction evaluation.
+
+NER evaluation (../blob/master/ie/src/main/scala/com/intel/ie/evaluation/NerEvaluation.scala) evaluates name entity recognition result. To do this, you need to label your test data with the format similar to [this](../blob/master/ie/data/evaluation/labeled/labeled-Apple.txt). You can follow the prompt of [Label.scala](../blob/master/ie/src/main/scala/com/intel/ie/evaluation/preparation/label/Label.scala) to label your test file, type **1** for **PERSON**, **2** for **TITLE**, **3** for **EMPLOYEE_OF** and "c" if you want to want to cancel last label and re-type.
+
+Relation extraction evaluation (../blob/master/ie/src/main/scala/com/intel/ie/evaluation/RelationEvaluation.scala) evaluates relation extraction
+
+The evaluation metric is precision/recall.
 
 ***
 # Getting Started
