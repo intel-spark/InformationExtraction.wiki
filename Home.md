@@ -95,11 +95,18 @@ The training data is put in the folder [data/NERDepartment](../tree/master/ie/da
 # Evaluation
 The evaluation system consists of two parts: NER evaluation and relation extraction evaluation.
 
-NER evaluation (../blob/master/ie/src/main/scala/com/intel/ie/evaluation/NerEvaluation.scala) evaluates name entity recognition result. To do this, you need to label your test data with the format similar to [this](../blob/master/ie/data/evaluation/labeled/labeled-Apple.txt). You can follow the prompt of [Label.scala](../blob/master/ie/src/main/scala/com/intel/ie/evaluation/preparation/label/Label.scala) to label your test file, type **1** for **PERSON**, **2** for **TITLE**, **3** for **EMPLOYEE_OF** and "c" if you want to want to cancel last label and re-type.
-
-Relation extraction evaluation (../blob/master/ie/src/main/scala/com/intel/ie/evaluation/RelationEvaluation.scala) evaluates relation extraction
-
+## Metric
 The evaluation metric is precision/recall.
+
+## NER evaluation 
+[NerEvaluation.scala](../blob/master/ie/src/main/scala/com/intel/ie/evaluation/NerEvaluation.scala) evaluates name entity recognition result. 
+Before evaluating NER model, you need to label your test data with the format similar to [this](../blob/master/ie/data/evaluation/labeled/labeled-Apple.txt). 
+
+You can follow the prompt of [Label.scala](../blob/master/ie/src/main/scala/com/intel/ie/evaluation/preparation/label/Label.scala) to label your test file, type ```1``` for **PERSON**, ```2``` for **TITLE**, ```3``` for **EMPLOYEE_OF** and ```c``` if you want to want to cancel last label and re-type.
+
+## Relation extraction evaluation (../blob/master/ie/src/main/scala/com/intel/ie/evaluation/RelationEvaluation.scala) evaluates relation extraction results. The dataset have been described in **Section. Dataset**. 
+
+
 
 ***
 # Getting Started
