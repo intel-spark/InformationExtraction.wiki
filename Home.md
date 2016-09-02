@@ -95,7 +95,7 @@ The training data is put in the folder [data/NERDepartment](../tree/master/ie/da
 
 ## Train a Statistical Relation Extractor Model
 
-The training data is generated from our labeled data. [RelationCorpExtractor.scala](../blob/master/ie/src/main/scala/com/intel/ie/dataExtraction/RelationCorpExtractor.scala) extracts from labeled data and generate the training corp with in conll format.
+The training data is generated from our labeled data. [RelationCorpExtractor.scala](../blob/master/ie/src/main/scala/com/intel/ie/dataExtraction/RelationCorpExtractor.scala) extracts from labeled data and generate the training corp in conll format.
 
 You can train a new model by using [IntelKBPStatisticalExtractor.java](..blob/master/ie/src/main/java/com/intel/ie/analytics/IntelKBPStatisticalExtractor.java).
 
@@ -127,7 +127,8 @@ Required Env :
 * How to run:
 * 	1)Download latest stanford coreNLP model from here.
 * 	2)Uncompress the downloaded jar file, and replace the edu folder in project ie.
-* 	3)Run SparkBatchTest, input data file paths or sentences to test.
+* 	3)Modify config.property file to your resource paths, the model ensemble mode, etc.
+* 	4)Run SparkBatchTest, input data file paths or sentences to test.
 
 ***
 
