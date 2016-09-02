@@ -93,6 +93,12 @@ Having labeled the data, [TabConverter.scala](../blob/master/ie/src/main/scala/c
 
 The training data is put in the folder [data/NERDepartment](../tree/master/ie/data/NERDepartment). It includes the data files, the meaning of the columns, and what features to generate via a properties file. The data files are in tab-separated columns, with minimally the word tokens in one column and the class labels in another column. [TrainModel.java] (../blob/master/ie/src/main/java/com/intel/ie/TrainModel.java) parses the files and creates a new classifier. The process needs several minutes and the new classifier is stored in [model](../tree/master/ie/model/) 
 
+## Train a Statistical Relation Extractor Model
+
+The training data is generated from our labeled data. [RelationCorpExtractor.scala](../blob/master/ie/src/main/scala/com/intel/ie/dataExtraction/RelationCorpExtractor.scala) extracts from labeled data and generate the training corp with in conll format.
+
+You can train a new model by using [IntelKBPStatisticalExtractor.java](..blob/master/ie/src/main/java/com/intel/ie/analytics/IntelKBPStatisticalExtractor.java).
+
 ***
 # Evaluation
 The evaluation system consists of two parts: NER evaluation and relation extraction evaluation.
