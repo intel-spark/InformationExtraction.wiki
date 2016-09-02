@@ -125,10 +125,10 @@ Required Env :
 (If using intellij, add the lib folder, Spark assembly jar file and scale SDK to the project library)
 
 * How to run:
-* 	1)Download latest stanford coreNLP model from here.
-* 	2)Uncompress the downloaded jar file, and replace the edu folder in project ie.
-* 	3)Modify config.property file to your resource paths, the model ensemble mode, etc.
-* 	4)Run SparkBatchTest, input data file paths or sentences to test.
+* 	1) Download latest stanford coreNLP model from here.
+* 	2) Uncompress the downloaded jar file, and replace the edu folder in project ie.
+* 	3) Modify config.property file to your resource paths, the model ensemble mode, etc.
+* 	4) Run SparkBatchTest, input data file paths or sentences to test.
 
 ***
 
