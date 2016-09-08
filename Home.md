@@ -26,18 +26,18 @@ More specifically, it’s a Relation Extraction problem.(https://en.wikipedia.or
 
 # Architecture 
 
- ![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/doc/images/Architecture.png)
+ ![](https://github.com/intel-analytics/InformationExtraction/blob/master/doc/images/Architecture.png)
 
 ***
 # System and Process Flow
 
 System Flow: 
  
-![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/doc/images/Systemflow.png)
+![](https://github.com/intel-analytics/InformationExtraction/blob/master/doc/images/Systemflow.png)
   
 Process Flow:
 
-![](https://github.com/intel-analytics/InformationExtraction/blob/master/ie/doc/images/processflow.png)
+![](https://github.com/intel-analytics/InformationExtraction/blob/master/doc/images/processflow.png)
 
 ***
 # Dataset
