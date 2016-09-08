@@ -124,13 +124,6 @@ Required Env :
  *  Scala 2.11.8 + Spark 2.0
 (If using intellij, add the lib folder, Spark assembly jar file and scale SDK to the project library)
 
-* How to run:
-* 	1) Download latest stanford coreNLP model from here.
-* 	2) Uncompress the downloaded jar file, and replace the edu folder in project ie.
-* 	3) Modify config.property file to your resource paths, the model ensemble mode, etc.
-* 	4) Run SparkBatchTest, input data file paths or sentences to test.
-
-***
 
 # More info
 Relation Extraction problems have been investigated for over 2 decades. Many available toolsets:
